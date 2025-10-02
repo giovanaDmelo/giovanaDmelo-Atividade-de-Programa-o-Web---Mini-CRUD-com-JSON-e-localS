@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedra Forte Mármore e Granitos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fdfdfd;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(90deg, #111, #444);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #666;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #111;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #111;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    p {
+      margin-bottom: 15px;
+      line-height: 1.7;
+    }
+
+    /* --- Serviços com galeria --- */
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .servicos-grid img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .servicos-grid img:hover {
+      transform: scale(1.05);
+    }
+
+    /* --- CRUD --- */
+    .crud-container {
+      background: #f9f9f9;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0px 6px 14px rgba(0,0,0,0.15);
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .input-area {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    input {
+      flex: 1;
+      min-width: 200px;
+      padding: 12px;
+      border: 1px solid #bbb;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 12px 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .btn-add {
+      background: #111;
+      color: white;
+    }
+
+    .btn-edit {
+      background: #444;
+      color: white;
+      margin-right: 5px;
+    }
+
+    .btn-del {
+      background: #c0392b;
+      color: white;
+    }
+
+    button:hover {
+      opacity: 0.85;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #eee;
+      padding: 12px;
+      margin-bottom: 8px;
+      border-radius: 8px;
+    }
+
+    .msg {
+      text-align: center;
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+      color: green;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: auto;
+    }
+
+    /* Responsividade */
+    @media (max-width: 600px) {
+      .input-area {
+        flex-direction: column;
+      }
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pedra Forte Mármore e Granitos</h1>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+    <a href="#solicitacao">Solicitação de Serviços</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>
+      A Pedra Forte é especializada em mármores e granitos, trazendo qualidade e elegância para projetos residenciais e comerciais. 
+    </p>
+    <p>
+      O fundador <strong>José Nilton Moura dos Santos</strong> nasceu no Piauí em <strong>12 de outubro de 1976</strong>. 
+      Em 1994, com apenas 17 anos, mudou-se para Brasília em busca de novas oportunidades. 
+      Trabalhou em diversas marmorarias da região, aprendendo técnicas e adquirindo experiência. 
+      Após anos de dedicação, em 2009 decidiu abrir o seu próprio negócio, dando início à trajetória da <strong>Pedra Forte Mármore e Granitos</strong>. 
+    </p>
+    <p>
+      Hoje, a empresa é reconhecida pela excelência, acabamento de alto padrão e compromisso com cada cliente.
+    </p>
+  </section>
+
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <p>Confira alguns dos nossos trabalhos realizados com dedicação e perfeição:</p>
+    <div class="servicos-grid">
+      <img src="WhatsApp Image 2025-05-29 at 09.41.49 (1).jpeg" alt="Serviço 1">
+      <img src="WhatsApp Image 2025-05-29 at 09.41.50.jpeg" alt="Serviço 2">
+      <img src="WhatsApp Image 2025-05-29 at 09.41.54.jpeg" alt="Serviço 3">
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p> WhatsApp: (61) 99999-9999</p>
+    <p> E-mail: contato@pedraforte.com</p>
+    <p> Instagram: @pedrafortemarmore</p>
+  </section>
+
+  <section id="solicitacao">
+    <h2>Solicitação de Serviços</h2>
+    <p>Adicione aqui os serviços que você deseja solicitar à Pedra Forte:</p>
+    <div class="crud-container">
+      <div class="msg" id="msg"></div>
+      <div class="input-area">
+        <input type="text" id="servicoInput" placeholder="Ex: Corte de granito para bancada">
+        <button class="btn-add" onclick="adicionarServico()">Adicionar</button>
+      </div>
+      <ul id="listaServicos"></ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Pedra Forte Mármore e Granitos | Desenvolvido com dedicação</p>
+  </footer>
+
+  <script>
+    let servicos = [];
+
+    function mostrarMensagem(texto) {
+      const msg = document.getElementById('msg');
+      msg.textContent = texto;
+      setTimeout(() => msg.textContent = "", 2000);
+    }
+
+    function salvarLocalStorage() {
+      localStorage.setItem("servicos", JSON.stringify(servicos));
+    }
+
+    function carregarLocalStorage() {
+      const dados = localStorage.getItem("servicos");
+      if (dados) {
+        servicos = JSON.parse(dados);
+      }
+      listarServicos();
+    }
+
+    function adicionarServico() {
+      const input = document.getElementById("servicoInput");
+      const valor = input.value.trim();
+
+      if (valor === "") {
+        mostrarMensagem("Digite um serviço válido ");
+        return;
+      }
+
+      if (servicos.includes(valor)) {
+        mostrarMensagem("Este serviço já foi adicionado ");
+        return;
+      }
+
+      servicos.push(valor);
+      salvarLocalStorage();
+      listarServicos();
+      input.value = "";
+      mostrarMensagem("Serviço adicionado com sucesso ");
+    }
+
+    function listarServicos() {
+      const lista = document.getElementById("listaServicos");
+      lista.innerHTML = "";
+
+      servicos.forEach((servico, index) => {
+        const li = document.createElement("li");
+        li.innerHTML = `
+          <span>${servico}</span>
+          <div>
+            <button class="btn-edit" onclick="editarServico(${index})">Editar</button>
+            <button class="btn-del" onclick="removerServico(${index})">Excluir</button>
+          </div>
+        `;
+        lista.appendChild(li);
+      });
+    }
+
+    function removerServico(index) {
+      servicos.splice(index, 1);
+      salvarLocalStorage();
+      listarServicos();
+      mostrarMensagem("Serviço removido ");
+    }
+
+    function editarServico(index) {
+      const input = document.getElementById("servicoInput");
+      input.value = servicos[index];
+      removerServico(index);
+    }
+
+    carregarLocalStorage();
+  </script>
+</body>
+</html>
